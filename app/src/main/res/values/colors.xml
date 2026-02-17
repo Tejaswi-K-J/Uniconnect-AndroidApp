@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="primaryColor">#4B2CE1</color>        <!-- UniConnect Purple -->
+    <color name="primaryVariant">#3A23B4</color>      <!-- Darker Purple -->
+    <color name="secondaryColor">#8B7BFF</color>      <!-- Soft Lavender -->
+    <color name="accentColor">#FF5C5C</color>         <!-- Red for Logout/Alerts -->
+
+    <!-- Neutral Colors -->
+    <color name="backgroundColor">#F8F8FF</color>     <!-- Soft Off-White -->
+    <color name="cardColor">#FFFFFF</color>           <!-- White Cards -->
+    <color name="textPrimary">#212121</color>         <!-- Dark Grey -->
+    <color name="textSecondary">#6F6F6F</color>       <!-- Medium Grey -->
+
+    <!-- Button Colors -->
+    <color name="buttonTextWhite">#FFFFFF</color>
+    <color name="buttonPurple">#4B2CE1</color>
+    <color name="buttonLavender">#8B7BFF</color>
+
+</resources>

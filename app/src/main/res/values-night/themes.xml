@@ -1,0 +1,26 @@
+<resources>
+
+    <!-- DARK THEME -->
+    <style name="Theme.UniConnect" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Material3 Color Scheme -->
+        <item name="colorPrimary">#D0C6FF</item>
+        <item name="colorPrimaryContainer">#4B2CE1</item>
+        <item name="colorSecondary">#AFA5FF</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">#121212</item>
+
+        <!-- Custom Dark Button -->
+        <item name="materialButtonStyle">@style/Widget.UniConnect.DarkButton</item>
+
+    </style>
+
+    <style name="Widget.UniConnect.DarkButton" parent="Widget.Material3.Button">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="backgroundTint">#4B2CE1</item>
+        <item name="android:padding">12dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+</resources>

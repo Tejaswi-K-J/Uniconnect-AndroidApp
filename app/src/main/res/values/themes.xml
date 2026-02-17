@@ -1,0 +1,27 @@
+<resources>
+
+    <!-- LIGHT THEME -->
+    <style name="Theme.UniConnect" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Material3 Color Scheme -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryContainer">@color/primaryVariant</item>
+        <item name="colorSecondary">@color/secondaryColor</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/backgroundColor</item>
+
+        <!-- Custom Button Style -->
+        <item name="materialButtonStyle">@style/Widget.UniConnect.Button</item>
+
+    </style>
+
+    <!-- CUSTOM BUTTON STYLE -->
+    <style name="Widget.UniConnect.Button" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/buttonTextWhite</item>
+        <item name="backgroundTint">@color/primaryColor</item>
+        <item name="android:padding">12dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+</resources>
